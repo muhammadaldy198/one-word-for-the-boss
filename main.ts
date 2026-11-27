@@ -1,0 +1,7 @@
+import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+
+// One word, written exactly once, no trailing newline.
+const target = "/output/entry.txt";
+mkdirSync("/output", { recursive: true });
+writeFileSync(target, "Goalpost", "utf8");
+chmodSync(target, 0o644);
